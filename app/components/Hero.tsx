@@ -3,6 +3,24 @@
 export default function Hero() {
   return (
     <section className="relative pt-32 pb-20 overflow-hidden">
+      {/* Decorative Animated SVG Pattern */}
+      <div className="absolute top-0 right-0 -z-10 opacity-20 pointer-events-none">
+        <svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="200" cy="200" r="150" stroke="url(#hero_grad)" strokeWidth="0.5">
+            <animate attributeName="r" values="150;180;150" dur="10s" repeatCount="indefinite" />
+          </circle>
+          <circle cx="200" cy="200" r="100" stroke="url(#hero_grad)" strokeWidth="1" strokeDasharray="5 10">
+            <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="20s" repeatCount="indefinite" />
+          </circle>
+          <defs>
+            <linearGradient id="hero_grad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+              <stop stopColor="#6366f1" />
+              <stop offset="1" stopColor="#0ea5e9" />
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+
       {/* Background ambient glows */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-indigo-600/20 rounded-full blur-[128px] -z-10"></div>
       <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-cyan-600/10 rounded-full blur-[128px] -z-10"></div>

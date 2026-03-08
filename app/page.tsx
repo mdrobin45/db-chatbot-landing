@@ -3,10 +3,12 @@ import Hero from "./components/Hero";
 import Features from "./components/Features";
 import HowItWorks from "./components/HowItWorks";
 import Footer from "./components/Footer";
+import BackgroundAnimations from "./components/BackgroundAnimations";
 
 export default function Home() {
   return (
-    <main className="min-h-screen selection:bg-indigo-500 selection:text-white bg-[#030712]">
+    <main className="min-h-screen selection:bg-indigo-500 selection:text-white relative">
+      <BackgroundAnimations />
       <Navbar />
       <Hero />
       <Features />
